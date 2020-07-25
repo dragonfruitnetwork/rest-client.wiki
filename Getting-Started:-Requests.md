@@ -6,7 +6,7 @@ An `ApiRequest` is a configurable request with space for setting params (form/qu
 The basic flow is:
 
 1. Create a request class
-2. Instantiate the class
+2. Instantiate the class (create a `new YourApiRequest()` and fill the data)
 3. Pass it into the client like `client.Perform<TResponse>(request);`
 
 ### Basic Request (with query params)
@@ -22,7 +22,7 @@ public class BasicGetRequest : ApiRequest
     public uint AppId { get; set; }
 
     [QueryParameter("count")]
-    public uint? Count { get; set; }
+    public uint? Count { get; set; } //values that == null are excluded, so if you have a uint (non-nullable) without setting a value, it'll be included as 0
 
     [QueryParameter("maxlength")]
     public uint? MaxDescriptionLength { get; set; }
