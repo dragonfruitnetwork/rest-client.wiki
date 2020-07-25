@@ -17,8 +17,5 @@ All you need to do is change the `Serializer` property of the client you want to
 
 ```c#
 var client = new ApiClient(); // Serializer = ApiJsonSerializer (by default)
-var xmlClient = new ApiClient
-{
-    Serializer = new ApiXmlSerializer()
-};
+var xmlClient = new ApiClient(new ApiXmlSerializer()); // Serializer = ApiXmlSerializer
 ```
