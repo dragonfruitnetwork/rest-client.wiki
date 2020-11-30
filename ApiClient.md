@@ -1,0 +1,1 @@
+An `ApiClient` is essentially an easy-to-use `HttpClient` with a set of built in methods for managing requests and the default data sent with them.
