@@ -2,10 +2,10 @@ To create an `ApiClient` you need to create an instance of the `ApiClient` class
 ```cs
 namespace App
 {
-	internal static class Shared
-	{
-		public static ApiClient Client { get; } = new ApiClient();
-	}
+   internal static class Shared
+   {
+        public static ApiClient Client { get; } = new ApiClient();
+   }
 }
 ```
 
