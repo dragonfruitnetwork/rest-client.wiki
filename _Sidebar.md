@@ -13,6 +13,8 @@
 - [Getting Started](https://github.com/dragonfruitnetwork/DragonFruit.Common/wiki/%5BApiRequest%5D-Getting-Started)
 - [File Requests](https://github.com/dragonfruitnetwork/DragonFruit.Common/wiki/%5BApiRequest%5D-File-Requests)
 - Headers
+- Queries & Form Parameters
+- Collections in Queries
 - Basic Requests
 - Fluent API
 
