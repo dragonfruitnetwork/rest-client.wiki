@@ -1,11 +1,11 @@
-The DragonFruit.Common Library is designed to make writing API wrappers easy and simple, with maintenance and alterations easy to adapt to.
+DragonFruit Data libraries aim to make it easy to interact with web and file APIs.
 
-The Library is split into 2 parts:
+### Summary
 
-### API Framework
-
-This is the main component that essentially controls a `HttpClient` in a way that is fast, memory-flexible and interactable with different serializations (Json, XML, etc.)
-
-### Services
-
-These are static methods that are used in smaller tasks, like saving a file (`FileService.WriteFile`) or getting a one-off item (`WebServices.StreamObject<T>(string url)`)
+- `ApiRequest` generates a `HttpRequestMessage`
+- `ApiFileRequest` extends a `ApiRequest`, providing the facility to download a file to a specified path
+- `BasicApiRequest` extends a `ApiRequest`, allowing the user to provide a url directly without needing to create a request class
+- `ApiClient` wraps a `HttpClient` and manages the headers, modifications and disposal
+- `ISerializer` allows different data types to be deserialized into respective classes.
+- `FileServices` wraps `FileStream`, `JsonSerializer` and `JsonTextWriter`
+- `WebServices` can be used for a _really_ basic `ApiClient` + `ApiRequest` combo, as a static service
