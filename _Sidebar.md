@@ -12,10 +12,10 @@
 ### Request
 - [Getting Started](https://github.com/dragonfruitnetwork/DragonFruit.Common/wiki/%5BApiRequest%5D-Getting-Started)
 - [File Requests](https://github.com/dragonfruitnetwork/DragonFruit.Common/wiki/%5BApiRequest%5D-File-Requests)
-- Headers
-- Queries & Form Parameters
-- Collections in Queries
-- Basic Requests
+- [Headers](https://github.com/dragonfruitnetwork/DragonFruit.Common/wiki/%5BApiRequest%5D-Headers)
+- [Queries & Form Parameters](https://github.com/dragonfruitnetwork/DragonFruit.Common/wiki/%5BApiRequest%5D-Queries-and-Form-Params)
+- [Collections in Queries](https://github.com/dragonfruitnetwork/DragonFruit.Common/wiki/%5BApiRequest%5D-Handling-Collections)
+- [Basic Requests](https://github.com/dragonfruitnetwork/DragonFruit.Common/wiki/%5BApiRequest%5D-Basic-Requests)
 - Fluent API
 
 ### Serializers
