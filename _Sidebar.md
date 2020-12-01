@@ -16,7 +16,7 @@
 - [Queries & Form Parameters](https://github.com/dragonfruitnetwork/DragonFruit.Common/wiki/%5BApiRequest%5D-Queries-and-Form-Params)
 - [Collections in Queries](https://github.com/dragonfruitnetwork/DragonFruit.Common/wiki/%5BApiRequest%5D-Handling-Collections)
 - [Basic Requests](https://github.com/dragonfruitnetwork/DragonFruit.Common/wiki/%5BApiRequest%5D-Basic-Requests)
-- Fluent API
+- [Fluent API](https://github.com/dragonfruitnetwork/DragonFruit.Common/wiki/%5BApiRequest%5D-Fluent-API)
 
 ### Serializers
 - [Creating Custom Serializers](https://github.com/dragonfruitnetwork/DragonFruit.Common/wiki/%5BISerializer%5D-Custom-Serializers)
