@@ -4,7 +4,7 @@ namespace App
 {
    internal static class Shared
    {
-        public static ApiClient Client { get; } = new ApiClient();
+        public static ApiClient Client { get; } = new ApiClient<SystemTextJsonSerializer>();
    }
 }
 ```
